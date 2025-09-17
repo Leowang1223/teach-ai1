@@ -1,0 +1,24 @@
+[
+  {
+    "id": "order_a1_001",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排列正確的詞序",
+    "sentence": "雖然今天下雨，但是我還是要出門",
+    "words": ["雖然", "今天", "下雨", "但是", "我", "還是", "要", "出門"],
+    "answer": ["雖然", "今天", "下雨", "但是", "我", "還是", "要", "出門"],
+    "audioUrl": "/audio/a1/雖然今天下雨但是我還是要出門.mp3",
+    "enHint": "Although it's raining today, I still need to go out"
+  },
+  {
+    "id": "order_a1_002",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "組成正確的句子",
+    "sentence": "如果明天不忙的話，我們可以一起看電影",
+    "words": ["如果", "明天", "不忙", "的話", "我們", "可以", "一起", "看電影"],
+    "answer": ["如果", "明天", "不忙", "的話", "我們", "可以", "一起", "看電影"],
+    "audioUrl": "/audio/a1/如果明天不忙的話我們可以一起看電影.mp3",
+    "enHint": "If we're not busy tomorrow, we can watch a movie together"
+  }
+]

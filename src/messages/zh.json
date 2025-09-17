@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "首頁",
+    "practice": "練習",
+    "placement": "分班測驗",
+    "review": "錯題本",
+    "settings": "設定",
+    "wrong": "錯題"
+  },
+  "practice": {
+    "title": "中文練習",
+    "description": "導引練習課程",
+    "matchPic": "圖配練習",
+    "matchPicDesc": "將中文詞彙與圖片配對",
+    "wordOrder": "語序練習",
+    "wordOrderDesc": "排列詞彙組成正確句子",
+    "listenChoice": "聽選練習", 
+    "listenChoiceDesc": "聽音頻並選擇正確答案",
+    "shadow": "跟讀練習",
+    "shadowDesc": "聽並重複句子"
+  },
+  "session": {
+    "practiceSession": "導引練習課程",
+    "start": "開始",
+    "pause": "暫停",
+    "resume": "繼續",
+    "finish": "完成",
+    "timeLeft": "剩餘時間",
+    "progress": "進度"
+  },
+  "placement": {
+    "title": "中文分班測驗",
+    "description": "測試您的中文程度",
+    "start": "開始測驗",
+    "next": "下一題",
+    "submit": "提交",
+    "complete": "測驗完成"
+  },
+  "level": {
+    "selectLevel": "等級",
+    "A0": "初學者 (A0)",
+    "A1": "基礎 (A1)",
+    "A2": "進階基礎 (A2)"
+  },
+  "common": {
+    "minutes": "分鐘",
+    "seconds": "秒",
+    "loading": "載入中...",
+    "error": "錯誤",
+    "retry": "重試",
+    "back": "返回",
+    "next": "下一個",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "儲存",
+    "edit": "編輯",
+    "delete": "刪除"
+  },
+  "audio": {
+    "play": "播放",
+    "pause": "暫停",
+    "replay": "重播",
+    "record": "錄音",
+    "stop": "停止"
+  },
+  "session-runner": {
+    "timedPractice": "定時練習",
+    "quickPractice": "快速練習",
+    "standardPractice": "標準練習", 
+    "deepPractice": "深度練習",
+    "autoSwitch": "自動切換練習模式",
+    "sessionPaused": "練習已暫停",
+    "continueSession": "繼續練習",
+    "segmentProgress": "段落進度",
+    "timeRemaining": "剩餘時間",
+    "completeSegment": "完成此段落"
+  }
+}

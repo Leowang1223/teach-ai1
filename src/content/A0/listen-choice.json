@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A0-listen-1",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的數字是什麼？",
+    "sentence": "一",
+    "options": ["一", "二", "三", "四"],
+    "correctAnswer": "一"
+  },
+  {
+    "id": "A0-listen-2",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的數字是什麼？",
+    "sentence": "三",
+    "options": ["一", "二", "三", "四"],
+    "correctAnswer": "三"
+  },
+  {
+    "id": "A0-listen-3",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的顏色是什麼？",
+    "sentence": "紅色",
+    "options": ["紅色", "藍色", "綠色", "黃色"],
+    "correctAnswer": "紅色"
+  },
+  {
+    "id": "A0-listen-4",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的動物是什麼？",
+    "sentence": "貓",
+    "options": ["狗", "貓", "鳥", "魚"],
+    "correctAnswer": "貓"
+  },
+  {
+    "id": "A0-listen-5",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的家庭成員是誰？",
+    "sentence": "媽媽",
+    "options": ["爸爸", "媽媽", "哥哥", "妹妹"],
+    "correctAnswer": "媽媽"
+  },
+  {
+    "id": "A0-listen-6",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的食物是什麼？",
+    "sentence": "蘋果",
+    "options": ["蘋果", "香蕉", "橘子", "草莓"],
+    "correctAnswer": "蘋果"
+  },
+  {
+    "id": "A0-listen-7",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的身體部位是什麼？",
+    "sentence": "眼睛",
+    "options": ["眼睛", "鼻子", "嘴巴", "耳朵"],
+    "correctAnswer": "眼睛"
+  },
+  {
+    "id": "A0-listen-8",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的交通工具是什麼？",
+    "sentence": "汽車",
+    "options": ["汽車", "飛機", "火車", "腳踏車"],
+    "correctAnswer": "汽車"
+  },
+  {
+    "id": "A0-listen-9",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的天氣是什麼？",
+    "sentence": "晴天",
+    "options": ["晴天", "雨天", "陰天", "雪天"],
+    "correctAnswer": "晴天"
+  },
+  {
+    "id": "A0-listen-10",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "聽到的數字是什麼？",
+    "sentence": "十",
+    "options": ["七", "八", "九", "十"],
+    "correctAnswer": "十"
+  }
+]

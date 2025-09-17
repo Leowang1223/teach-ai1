@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "Home",
+    "practice": "Practice",
+    "placement": "Placement Test",
+    "review": "Wrong Questions",
+    "settings": "Settings",
+    "wrong": "Wrong"
+  },
+  "practice": {
+    "title": "Chinese Practice",
+    "description": "Guided practice session for",
+    "matchPic": "Match Pictures",
+    "matchPicDesc": "Match Chinese words with images",
+    "wordOrder": "Word Order",
+    "wordOrderDesc": "Arrange words to form correct sentences",
+    "listenChoice": "Listen & Choose",
+    "listenChoiceDesc": "Listen to audio and choose the correct answer",
+    "shadow": "Shadow Practice",
+    "shadowDesc": "Listen and repeat sentences"
+  },
+  "session": {
+    "practiceSession": "Guided Practice Session",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "finish": "Finish",
+    "timeLeft": "Time Left",
+    "progress": "Progress"
+  },
+  "placement": {
+    "title": "Chinese Placement Test",
+    "description": "Find your Chinese level",
+    "start": "Start Test",
+    "next": "Next",
+    "submit": "Submit",
+    "complete": "Test Complete"
+  },
+  "level": {
+    "selectLevel": "Level",
+    "A0": "Beginner (A0)",
+    "A1": "Elementary (A1)", 
+    "A2": "Pre-Intermediate (A2)"
+  },
+  "common": {
+    "minutes": "minutes",
+    "seconds": "seconds",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete"
+  },
+  "audio": {
+    "play": "Play",
+    "pause": "Pause",
+    "replay": "Replay",
+    "record": "Record",
+    "stop": "Stop"
+  },
+  "session-runner": {
+    "timedPractice": "Timed Practice",
+    "quickPractice": "Quick Practice",
+    "standardPractice": "Standard Practice",
+    "deepPractice": "Deep Practice",
+    "autoSwitch": "Auto-switch practice modes",
+    "sessionPaused": "Session Paused",
+    "continueSession": "Continue Session",
+    "segmentProgress": "Segment Progress",
+    "timeRemaining": "Time Remaining",
+    "completeSegment": "Complete This Segment"
+  }
+}

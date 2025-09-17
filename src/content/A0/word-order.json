@@ -1,0 +1,90 @@
+[
+  {
+    "id": "order_a0_001",
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "請排列正確的詞序",
+    "sentence": "我是學生",
+    "words": ["我", "是", "學生"],
+    "answer": ["我", "是", "學生"],
+    "audioUrl": "/audio/a0/我是學生.mp3",
+    "enHint": "I am a student"
+  },
+  {
+    "id": "order_a0_002", 
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "排列這些詞語",
+    "sentence": "這是我的書",
+    "words": ["這", "是", "我", "的", "書"],
+    "answer": ["這", "是", "我", "的", "書"],
+    "audioUrl": "/audio/a0/這是我的書.mp3",
+    "enHint": "This is my book"
+  },
+  {
+    "id": "order_a0_003",
+    "level": "A0", 
+    "type": "word-order",
+    "prompt": "請重新排列詞序",
+    "sentence": "我喜歡吃蘋果",
+    "words": ["我", "喜歡", "吃", "蘋果"],
+    "answer": ["我", "喜歡", "吃", "蘋果"],
+    "audioUrl": "/audio/a0/我喜歡吃蘋果.mp3",
+    "enHint": "I like to eat apples"
+  },
+  {
+    "id": "order_a0_004",
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "組成正確的句子",
+    "sentence": "他是我的朋友",
+    "words": ["他", "是", "我", "的", "朋友"],
+    "answer": ["他", "是", "我", "的", "朋友"],
+    "audioUrl": "/audio/a0/他是我的朋友.mp3",
+    "enHint": "He is my friend"
+  },
+  {
+    "id": "order_a0_005",
+    "level": "A0",
+    "type": "word-order", 
+    "prompt": "請排列詞語順序",
+    "sentence": "今天天氣很好",
+    "words": ["今天", "天氣", "很", "好"],
+    "answer": ["今天", "天氣", "很", "好"],
+    "audioUrl": "/audio/a0/今天天氣很好.mp3",
+    "enHint": "The weather is very good today"
+  },
+  {
+    "id": "order_a0_006",
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "重新組合句子",
+    "sentence": "我們在學校學習中文",
+    "words": ["我們", "在", "學校", "學習", "中文"],
+    "answer": ["我們", "在", "學校", "學習", "中文"],
+    "audioUrl": "/audio/a0/我們在學校學習中文.mp3",
+    "enHint": "We study Chinese at school"
+  },
+  {
+    "id": "order_a0_007",
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "排列正確的語序",
+    "sentence": "媽媽做飯很好吃",
+    "words": ["媽媽", "做", "飯", "很", "好吃"],
+    "answer": ["媽媽", "做", "飯", "很", "好吃"],
+    "audioUrl": "/audio/a0/媽媽做飯很好吃.mp3",
+    "enHint": "Mom cooks delicious food"
+  },
+  {
+    "id": "order_a0_008",
+    "level": "A0",
+    "type": "word-order",
+    "prompt": "組成完整的句子",
+    "sentence": "我每天八點上班",
+    "words": ["我", "每天", "八點", "上班"],
+    "answer": ["我", "每天", "八點", "上班"],
+    "audioUrl": "/audio/a0/我每天八點上班.mp3", 
+    "enHint": "I go to work at eight o'clock every day"
+  }
+]

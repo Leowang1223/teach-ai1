@@ -1,0 +1,264 @@
+[
+  {
+    "id": "placement_001",
+    "level": "A0",
+    "type": "match-pic",
+    "prompt": "選擇正確的圖片：你好",
+    "content": "你好",
+    "options": [
+      {
+        "id": "opt_001_1",
+        "text": "圖片A",
+        "imageUrl": "/images/hello.jpg"
+      },
+      {
+        "id": "opt_001_2", 
+        "text": "圖片B",
+        "imageUrl": "/images/goodbye.jpg"
+      },
+      {
+        "id": "opt_001_3",
+        "text": "圖片C", 
+        "imageUrl": "/images/thank_you.jpg"
+      }
+    ],
+    "answer": ["opt_001_1"],
+    "audioUrl": "/audio/hello.mp3"
+  },
+  {
+    "id": "placement_002",
+    "level": "A0", 
+    "type": "word-order",
+    "prompt": "請排列正確的詞序：",
+    "content": "我是學生",
+    "options": [
+      {
+        "id": "word_001",
+        "text": "我"
+      },
+      {
+        "id": "word_002", 
+        "text": "是"
+      },
+      {
+        "id": "word_003",
+        "text": "學生"
+      }
+    ],
+    "answer": ["word_001", "word_002", "word_003"]
+  },
+  {
+    "id": "placement_003",
+    "level": "A0",
+    "type": "listen-choice", 
+    "prompt": "聽音頻，選擇正確答案：",
+    "content": "謝謝",
+    "options": [
+      {
+        "id": "listen_001_1",
+        "text": "謝謝"
+      },
+      {
+        "id": "listen_001_2",
+        "text": "對不起"
+      },
+      {
+        "id": "listen_001_3", 
+        "text": "不客氣"
+      }
+    ],
+    "answer": ["listen_001_1"],
+    "audioUrl": "/audio/thank_you.mp3"
+  },
+  {
+    "id": "placement_004",
+    "level": "A1",
+    "type": "match-pic",
+    "prompt": "這個人在做什麼？",
+    "content": "看書",
+    "options": [
+      {
+        "id": "act_001_1",
+        "text": "看書",
+        "imageUrl": "/images/reading.jpg"
+      },
+      {
+        "id": "act_001_2",
+        "text": "寫字", 
+        "imageUrl": "/images/writing.jpg"
+      },
+      {
+        "id": "act_001_3",
+        "text": "睡覺",
+        "imageUrl": "/images/sleeping.jpg"
+      }
+    ],
+    "answer": ["act_001_1"]
+  },
+  {
+    "id": "placement_005",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排列正確的詞序：",
+    "content": "今天天氣很好",
+    "options": [
+      {
+        "id": "word_011",
+        "text": "今天",
+        "audioUrl": "/audio/jintian.mp3"
+      },
+      {
+        "id": "word_012",
+        "text": "天氣",
+        "audioUrl": "/audio/tianqi.mp3"
+      },
+      {
+        "id": "word_013", 
+        "text": "很",
+        "audioUrl": "/audio/hen.mp3"
+      },
+      {
+        "id": "word_014",
+        "text": "好",
+        "audioUrl": "/audio/hao.mp3"
+      }
+    ],
+    "answer": ["word_011", "word_012", "word_013", "word_014"],
+    "audioUrl": "/audio/jintian_tianqi_hen_hao.mp3"
+  },
+  {
+    "id": "placement_006",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽對話，選擇正確答案：他們在談論什麼？",
+    "options": [
+      {
+        "id": "topic_001_1",
+        "text": "天氣"
+      },
+      {
+        "id": "topic_001_2",
+        "text": "工作"
+      },
+      {
+        "id": "topic_001_3",
+        "text": "家庭"
+      }
+    ],
+    "answer": ["topic_001_1"],
+    "audioUrl": "/audio/weather_conversation.mp3"
+  },
+  {
+    "id": "placement_007",
+    "level": "A2",
+    "type": "match-pic", 
+    "prompt": "根據圖片內容，選擇最適合的描述：",
+    "options": [
+      {
+        "id": "desc_001_1",
+        "text": "他們正在商店購物",
+        "imageUrl": "/images/shopping.jpg",
+        "audioUrl": "/audio/shopping.mp3"
+      },
+      {
+        "id": "desc_001_2",
+        "text": "他們正在餐廳吃飯",
+        "imageUrl": "/images/restaurant.jpg",
+        "audioUrl": "/audio/restaurant.mp3"
+      },
+      {
+        "id": "desc_001_3",
+        "text": "他們正在公園散步",
+        "imageUrl": "/images/park.jpg",
+        "audioUrl": "/audio/park.mp3"
+      }
+    ],
+    "answer": ["desc_001_1"],
+    "audioUrl": "/audio/picture_description.mp3"
+  },
+  {
+    "id": "placement_008",
+    "level": "A2",
+    "type": "word-order",
+    "prompt": "請排列正確的詞序：",
+    "options": [
+      {
+        "id": "word_021",
+        "text": "雖然"
+      },
+      {
+        "id": "word_022",
+        "text": "今天"
+      },
+      {
+        "id": "word_023",
+        "text": "下雨"
+      },
+      {
+        "id": "word_024",
+        "text": "但是"
+      },
+      {
+        "id": "word_025",
+        "text": "我"
+      },
+      {
+        "id": "word_026",
+        "text": "還是"
+      },
+      {
+        "id": "word_027",
+        "text": "要"
+      },
+      {
+        "id": "word_028",
+        "text": "出門"
+      }
+    ],
+    "answer": ["word_021", "word_022", "word_023", "word_024", "word_025", "word_026", "word_027", "word_028"]
+  },
+  {
+    "id": "placement_009", 
+    "level": "A2",
+    "type": "listen-choice",
+    "prompt": "聽完對話，回答：說話者的態度是什麼？",
+    "options": [
+      {
+        "id": "attitude_001_1",
+        "text": "同意"
+      },
+      {
+        "id": "attitude_001_2",
+        "text": "反對"
+      },
+      {
+        "id": "attitude_001_3",
+        "text": "中立"
+      }
+    ],
+    "answer": ["attitude_001_2"],
+    "audioUrl": "/audio/disagreement.mp3"
+  },
+  {
+    "id": "placement_010",
+    "level": "A2",
+    "type": "listen-choice",
+    "prompt": "根據聽到的內容，推斷說話者的職業：",
+    "options": [
+      {
+        "id": "job_001_1",
+        "text": "醫生"
+      },
+      {
+        "id": "job_001_2", 
+        "text": "老師"
+      },
+      {
+        "id": "job_001_3",
+        "text": "銷售員"
+      }
+    ],
+    "answer": ["job_001_1"],
+    "audioUrl": "/audio/doctor_consultation.mp3"
+  }
+]

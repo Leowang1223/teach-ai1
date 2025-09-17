@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lc_a0_001",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "你好嗎？",
+    "options": [
+      "你好嗎？",
+      "你在哪裡？",
+      "你叫什麼名字？"
+    ],
+    "correctAnswer": "你好嗎？",
+    "audioUrl": "",
+    "category": "問候語"
+  },
+  {
+    "id": "lc_a0_002",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "謝謝你。",
+    "options": [
+      "謝謝你。",
+      "對不起。",
+      "再見。"
+    ],
+    "correctAnswer": "謝謝你。",
+    "audioUrl": "",
+    "category": "感謝用語"
+  },
+  {
+    "id": "lc_a0_003",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "我愛你。",
+    "options": [
+      "我愛你。",
+      "我想喝水。",
+      "你好嗎？"
+    ],
+    "correctAnswer": "我愛你。",
+    "audioUrl": "",
+    "category": "愛情表達"
+  },
+  {
+    "id": "lc_a0_004",
+    "level": "A0",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "再見。",
+    "options": [
+      "再見。",
+      "你好嗎？",
+      "我想吃飯。"
+    ],
+    "correctAnswer": "再見。",
+    "audioUrl": "",
+    "category": "告別語"
+  }
+]

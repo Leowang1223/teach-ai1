@@ -1,0 +1,47 @@
+[
+  {
+    "id": "A1-listen-1",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽到的職業是什麼？",
+    "sentence": "老師",
+    "options": ["醫生", "老師", "學生", "護士"],
+    "correctAnswer": "老師"
+  },
+  {
+    "id": "A1-listen-2",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽到的時間是什麼？",
+    "sentence": "早上",
+    "options": ["早上", "中午", "下午", "晚上"],
+    "correctAnswer": "早上"
+  },
+  {
+    "id": "A1-listen-3",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽到的地點是什麼？",
+    "sentence": "學校",
+    "options": ["家裡", "學校", "公園", "商店"],
+    "correctAnswer": "學校"
+  },
+  {
+    "id": "A1-listen-4",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽到的動作是什麼？",
+    "sentence": "吃飯",
+    "options": ["睡覺", "吃飯", "讀書", "看電視"],
+    "correctAnswer": "吃飯"
+  },
+  {
+    "id": "A1-listen-5",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "聽到的月份是什麼？",
+    "sentence": "一月",
+    "options": ["一月", "二月", "三月", "四月"],
+    "correctAnswer": "一月"
+  }
+]

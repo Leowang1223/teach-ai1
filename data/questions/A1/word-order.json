@@ -1,0 +1,325 @@
+[
+  {
+    "id": "wo_a1_001",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我是學生",
+    "words": [
+      "學生",
+      "我",
+      "是"
+    ],
+    "answer": [
+      "我",
+      "是",
+      "學生"
+    ],
+    "audioUrl": "",
+    "enHint": "I am a student"
+  },
+  {
+    "id": "wo_a1_002",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "你好嗎",
+    "words": [
+      "嗎",
+      "好",
+      "你"
+    ],
+    "answer": [
+      "你",
+      "好",
+      "嗎"
+    ],
+    "audioUrl": "",
+    "enHint": "How are you"
+  },
+  {
+    "id": "wo_a1_003",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "他在吃飯",
+    "words": [
+      "在",
+      "他",
+      "吃飯"
+    ],
+    "answer": [
+      "他",
+      "在",
+      "吃飯"
+    ],
+    "audioUrl": "",
+    "enHint": "He is eating"
+  },
+  {
+    "id": "wo_a1_004",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我喜歡跳舞",
+    "words": [
+      "跳舞",
+      "喜歡",
+      "我"
+    ],
+    "answer": [
+      "我",
+      "喜歡",
+      "跳舞"
+    ],
+    "audioUrl": "",
+    "enHint": "I like dancing"
+  },
+  {
+    "id": "wo_a1_005",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "她喜歡唱歌",
+    "words": [
+      "喜歡",
+      "唱歌",
+      "她"
+    ],
+    "answer": [
+      "她",
+      "喜歡",
+      "唱歌"
+    ],
+    "audioUrl": "",
+    "enHint": "She likes singing"
+  },
+  {
+    "id": "wo_a1_006",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我要一杯咖啡",
+    "words": [
+      "咖啡",
+      "一杯",
+      "我要"
+    ],
+    "answer": [
+      "我要",
+      "一杯",
+      "咖啡"
+    ],
+    "audioUrl": "",
+    "enHint": "I want a cup of coffee"
+  },
+  {
+    "id": "wo_a1_007",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "你喜歡吃水果嗎",
+    "words": [
+      "吃",
+      "水果",
+      "你喜歡",
+      "嗎"
+    ],
+    "answer": [
+      "你喜歡",
+      "吃",
+      "水果",
+      "嗎"
+    ],
+    "audioUrl": "",
+    "enHint": "Do you like eating fruits"
+  },
+  {
+    "id": "wo_a1_008",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "他在看書",
+    "words": [
+      "在",
+      "他",
+      "看書"
+    ],
+    "answer": [
+      "他",
+      "在",
+      "看書"
+    ],
+    "audioUrl": "",
+    "enHint": "He is reading a book"
+  },
+  {
+    "id": "wo_a1_009",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我喜歡去公園散步",
+    "words": [
+      "散步",
+      "喜歡",
+      "我去",
+      "公園"
+    ],
+    "answer": [
+      "我",
+      "喜歡",
+      "去",
+      "公園",
+      "散步"
+    ],
+    "audioUrl": "",
+    "enHint": "I like to take a walk in the park"
+  },
+  {
+    "id": "wo_a1_010",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我很高興見到你",
+    "words": [
+      "見到",
+      "你",
+      "很高興",
+      "我"
+    ],
+    "answer": [
+      "我",
+      "很高興",
+      "見到",
+      "你"
+    ],
+    "audioUrl": "",
+    "enHint": "I'm very happy to see you"
+  },
+  {
+    "id": "wo_a1_011",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我有一隻貓",
+    "words": [
+      "貓",
+      "有",
+      "一隻",
+      "我"
+    ],
+    "answer": [
+      "我",
+      "有",
+      "一隻",
+      "貓"
+    ],
+    "audioUrl": "",
+    "enHint": "I have a cat"
+  },
+  {
+    "id": "wo_a1_012",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "你在做什麼",
+    "words": [
+      "在",
+      "你",
+      "做",
+      "什麼"
+    ],
+    "answer": [
+      "你",
+      "在",
+      "做",
+      "什麼"
+    ],
+    "audioUrl": "",
+    "enHint": "What are you doing"
+  },
+  {
+    "id": "wo_a1_013",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "他喜歡看電影",
+    "words": [
+      "喜歡",
+      "看",
+      "他",
+      "電影"
+    ],
+    "answer": [
+      "他",
+      "喜歡",
+      "看",
+      "電影"
+    ],
+    "audioUrl": "",
+    "enHint": "He likes watching movies"
+  },
+  {
+    "id": "wo_a1_014",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我會說英文",
+    "words": [
+      "說",
+      "英文",
+      "我",
+      "會"
+    ],
+    "answer": [
+      "我",
+      "會",
+      "說",
+      "英文"
+    ],
+    "audioUrl": "",
+    "enHint": "I can speak English"
+  },
+  {
+    "id": "wo_a1_015",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "你是我的好朋友",
+    "words": [
+      "好朋友",
+      "你",
+      "我的",
+      "是"
+    ],
+    "answer": [
+      "你",
+      "是",
+      "我的",
+      "好朋友"
+    ],
+    "audioUrl": "",
+    "enHint": "You are my good friend"
+  },
+  {
+    "id": "wo_a1_016",
+    "level": "A1",
+    "type": "word-order",
+    "prompt": "請排成正確語序",
+    "sentence": "我喜歡吃巧克力",
+    "words": [
+      "喜歡",
+      "巧克力",
+      "吃",
+      "我"
+    ],
+    "answer": [
+      "我",
+      "喜歡",
+      "吃",
+      "巧克力"
+    ],
+    "audioUrl": "",
+    "enHint": "I like eating chocolate"
+  }
+]

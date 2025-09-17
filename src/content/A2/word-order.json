@@ -1,0 +1,13 @@
+[
+  {
+    "id": "order_a2_001",
+    "level": "A2",
+    "type": "word-order",
+    "prompt": "請排列正確的詞序",
+    "sentence": "為了提高中文水平，我決定每天堅持練習",
+    "words": ["為了", "提高", "中文", "水平", "我", "決定", "每天", "堅持", "練習"],
+    "answer": ["為了", "提高", "中文", "水平", "我", "決定", "每天", "堅持", "練習"],
+    "audioUrl": "/audio/a2/為了提高中文水平我決定每天堅持練習.mp3",
+    "enHint": "In order to improve my Chinese level, I decided to practice every day"
+  }
+]

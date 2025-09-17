@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A0-shadow-daily-1",
+    "level": "A0",
+    "textZh": "你好",
+    "pinyin": "nǐ hǎo",
+    "enHint": "Hello",
+    "difficulty": "easy",
+    "category": "greeting"
+  },
+  {
+    "id": "A0-shadow-daily-2",
+    "level": "A0",
+    "textZh": "謝謝",
+    "pinyin": "xiè xiè",
+    "enHint": "Thank you",
+    "difficulty": "easy",
+    "category": "courtesy"
+  },
+  {
+    "id": "A0-shadow-daily-3",
+    "level": "A0",
+    "textZh": "我是學生",
+    "pinyin": "wǒ shì xué shēng",
+    "enHint": "I am a student",
+    "difficulty": "easy",
+    "category": "self-introduction"
+  },
+  {
+    "id": "A0-shadow-daily-4",
+    "level": "A0",
+    "textZh": "今天天氣很好",
+    "pinyin": "jīn tiān tiān qì hěn hǎo",
+    "enHint": "The weather is very good today",
+    "difficulty": "medium",
+    "category": "daily"
+  },
+  {
+    "id": "A0-shadow-daily-5",
+    "level": "A0",
+    "textZh": "我喜歡學中文",
+    "pinyin": "wǒ xǐ huān xué zhōng wén",
+    "enHint": "I like to learn Chinese",
+    "difficulty": "medium",
+    "category": "hobby"
+  },
+  {
+    "id": "A0-shadow-daily-6",
+    "level": "A0",
+    "textZh": "不客氣",
+    "pinyin": "bù kè qì",
+    "enHint": "You're welcome",
+    "difficulty": "easy",
+    "category": "courtesy"
+  },
+  {
+    "id": "A0-shadow-daily-7",
+    "level": "A0",
+    "textZh": "對不起",
+    "pinyin": "duì bù qǐ",
+    "enHint": "Sorry",
+    "difficulty": "easy",
+    "category": "courtesy"
+  },
+  {
+    "id": "A0-shadow-daily-8",
+    "level": "A0",
+    "textZh": "沒關係",
+    "pinyin": "méi guān xì",
+    "enHint": "It doesn't matter",
+    "difficulty": "easy",
+    "category": "courtesy"
+  },
+  {
+    "id": "A0-shadow-daily-9",
+    "level": "A0",
+    "textZh": "再見",
+    "pinyin": "zài jiàn",
+    "enHint": "Goodbye",
+    "difficulty": "easy",
+    "category": "greeting"
+  },
+  {
+    "id": "A0-shadow-daily-10",
+    "level": "A0",
+    "textZh": "明天見",
+    "pinyin": "míng tiān jiàn",
+    "enHint": "See you tomorrow",
+    "difficulty": "easy",
+    "category": "greeting"
+  }
+]

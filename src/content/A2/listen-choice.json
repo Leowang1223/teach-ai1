@@ -1,0 +1,29 @@
+[
+  {
+    "id": "A2-listen-1",
+    "level": "A2",
+    "type": "listen-choice",
+    "prompt": "聽到的句子描述什麼情況？",
+    "sentence": "他正在寫作業",
+    "options": ["他正在寫作業", "他正在看書", "他正在玩遊戲", "他正在睡覺"],
+    "correctAnswer": "他正在寫作業"
+  },
+  {
+    "id": "A2-listen-2",
+    "level": "A2",
+    "type": "listen-choice",
+    "prompt": "聽到的天氣描述是什麼？",
+    "sentence": "今天天氣很好",
+    "options": ["今天很熱", "今天很冷", "今天天氣很好", "今天下雨"],
+    "correctAnswer": "今天天氣很好"
+  },
+  {
+    "id": "A2-listen-3",
+    "level": "A2",
+    "type": "listen-choice",
+    "prompt": "聽到的購物情況是什麼？",
+    "sentence": "我想買一件衣服",
+    "options": ["我想買書", "我想買食物", "我想買一件衣服", "我想買玩具"],
+    "correctAnswer": "我想買一件衣服"
+  }
+]

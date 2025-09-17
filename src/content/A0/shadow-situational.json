@@ -1,0 +1,92 @@
+[
+  {
+    "id": "A0-shadow-situational-1",
+    "level": "A0",
+    "textZh": "請問這個多少錢",
+    "pinyin": "qǐng wèn zhè gè duō shǎo qián",
+    "enHint": "How much is this?",
+    "difficulty": "medium",
+    "category": "shopping"
+  },
+  {
+    "id": "A0-shadow-situational-2",
+    "level": "A0",
+    "textZh": "我想要一杯咖啡",
+    "pinyin": "wǒ xiǎng yào yī bēi kā fēi",
+    "enHint": "I want a cup of coffee",
+    "difficulty": "medium",
+    "category": "restaurant"
+  },
+  {
+    "id": "A0-shadow-situational-3",
+    "level": "A0",
+    "textZh": "洗手間在哪裡",
+    "pinyin": "xǐ shǒu jiān zài nǎ lǐ",
+    "enHint": "Where is the bathroom?",
+    "difficulty": "medium",
+    "category": "directions"
+  },
+  {
+    "id": "A0-shadow-situational-4",
+    "level": "A0",
+    "textZh": "我要買單",
+    "pinyin": "wǒ yào mǎi dān",
+    "enHint": "I want to pay the bill",
+    "difficulty": "easy",
+    "category": "restaurant"
+  },
+  {
+    "id": "A0-shadow-situational-5",
+    "level": "A0",
+    "textZh": "這裡可以刷卡嗎",
+    "pinyin": "zhè lǐ kě yǐ shuā kǎ ma",
+    "enHint": "Can I pay by card here?",
+    "difficulty": "hard",
+    "category": "shopping"
+  },
+  {
+    "id": "A0-shadow-situational-6",
+    "level": "A0",
+    "textZh": "火車站怎麼走",
+    "pinyin": "huǒ chē zhàn zěn me zǒu",
+    "enHint": "How to get to the train station?",
+    "difficulty": "medium",
+    "category": "directions"
+  },
+  {
+    "id": "A0-shadow-situational-7",
+    "level": "A0",
+    "textZh": "我迷路了",
+    "pinyin": "wǒ mí lù le",
+    "enHint": "I am lost",
+    "difficulty": "easy",
+    "category": "directions"
+  },
+  {
+    "id": "A0-shadow-situational-8",
+    "level": "A0",
+    "textZh": "可以幫我嗎",
+    "pinyin": "kě yǐ bāng wǒ ma",
+    "enHint": "Can you help me?",
+    "difficulty": "easy",
+    "category": "help"
+  },
+  {
+    "id": "A0-shadow-situational-9",
+    "level": "A0",
+    "textZh": "我聽不懂",
+    "pinyin": "wǒ tīng bù dǒng",
+    "enHint": "I don't understand",
+    "difficulty": "easy",
+    "category": "communication"
+  },
+  {
+    "id": "A0-shadow-situational-10",
+    "level": "A0",
+    "textZh": "請說慢一點",
+    "pinyin": "qǐng shuō màn yī diǎn",
+    "enHint": "Please speak slower",
+    "difficulty": "medium",
+    "category": "communication"
+  }
+]

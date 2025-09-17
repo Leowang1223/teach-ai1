@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lc_a1_001",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "你好嗎？",
+    "options": [
+      "你好嗎？",
+      "你在哪裡？",
+      "你叫什麼名字？"
+    ],
+    "correctAnswer": "你好嗎？",
+    "audioUrl": "",
+    "category": "問候語"
+  },
+  {
+    "id": "lc_a1_002",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "你吃飯了嗎？",
+    "options": [
+      "你吃飯了嗎？",
+      "你在做什麼？",
+      "你幾歲了？"
+    ],
+    "correctAnswer": "你吃飯了嗎？",
+    "audioUrl": "",
+    "category": "用餐"
+  },
+  {
+    "id": "lc_a1_003",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "你想喝茶還是咖啡？",
+    "options": [
+      "你想喝茶還是咖啡？",
+      "你要去哪裡？",
+      "你的家人在哪裡？"
+    ],
+    "correctAnswer": "你想喝茶還是咖啡？",
+    "audioUrl": "",
+    "category": "點餐"
+  },
+  {
+    "id": "lc_a1_004",
+    "level": "A1",
+    "type": "listen-choice",
+    "prompt": "請選出你聽到的內容",
+    "sentence": "你今天有空嗎？",
+    "options": [
+      "你今天有空嗎？",
+      "你要去哪裡？",
+      "你想做什麼？"
+    ],
+    "correctAnswer": "你今天有空嗎？",
+    "audioUrl": "",
+    "category": "約會"
+  }
+]

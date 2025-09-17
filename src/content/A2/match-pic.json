@@ -1,0 +1,22 @@
+[
+  {
+    "id": "match_a2_001",
+    "level": "A2",
+    "type": "match-pic",
+    "prompt": "選擇最合適的表達方式",
+    "pairs": [
+      {
+        "imageId": "img_business",
+        "imageUrl": "/images/a2/business.jpg",
+        "correctText": "商務會議",
+        "options": ["商務會議", "朋友聚會", "家庭聚餐", "學術討論"]
+      },
+      {
+        "imageId": "img_culture",
+        "imageUrl": "/images/a2/culture.jpg",
+        "correctText": "文化交流",
+        "options": ["文化交流", "體育比賽", "科技展覽", "藝術表演"]
+      }
+    ]
+  }
+]

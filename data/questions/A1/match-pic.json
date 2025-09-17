@@ -1,0 +1,234 @@
+[
+  {
+    "id": "mp_a1_001",
+    "level": "A1",
+    "type": "match-pic",
+    "prompt": "將圖片與正確的中文詞語配對",
+    "pairs": [
+      {
+        "imageId": "img_apple",
+        "imageUrl": "",
+        "correctText": "蘋果",
+        "options": [
+          "蘋果",
+          "香蕉",
+          "橘子",
+          "梨子"
+        ],
+        "meta": {
+          "imagePrompt": "red apple on white background, simple illustration"
+        }
+      },
+      {
+        "imageId": "img_cat",
+        "imageUrl": "",
+        "correctText": "貓",
+        "options": [
+          "貓",
+          "狗",
+          "兔子",
+          "小鳥"
+        ],
+        "meta": {
+          "imagePrompt": "a cute cat with green eyes, sitting on a mat"
+        }
+      },
+      {
+        "imageId": "img_clock",
+        "imageUrl": "",
+        "correctText": "時鐘",
+        "options": [
+          "時鐘",
+          "手錶",
+          "日曆",
+          "鬧鐘"
+        ],
+        "meta": {
+          "imagePrompt": "a classic round wall clock with black and white design"
+        }
+      },
+      {
+        "imageId": "img_bed",
+        "imageUrl": "",
+        "correctText": "床",
+        "options": [
+          "床",
+          "椅子",
+          "桌子",
+          "衣櫃"
+        ],
+        "meta": {
+          "imagePrompt": "a neatly made bed with pillows and blanket"
+        }
+      },
+      {
+        "imageId": "img_rain",
+        "imageUrl": "",
+        "correctText": "下雨",
+        "options": [
+          "下雨",
+          "打雷",
+          "風吹",
+          "陽光"
+        ],
+        "meta": {
+          "imagePrompt": "raindrops falling on a window glass, blurred background"
+        }
+      },
+      {
+        "imageId": "img_bicycle",
+        "imageUrl": "",
+        "correctText": "腳踏車",
+        "options": [
+          "腳踏車",
+          "汽車",
+          "機車",
+          "飛機"
+        ],
+        "meta": {
+          "imagePrompt": "a red bicycle parked by a tree in the park"
+        }
+      },
+      {
+        "imageId": "img_flower",
+        "imageUrl": "",
+        "correctText": "花",
+        "options": [
+          "花",
+          "樹",
+          "草",
+          "葉子"
+        ],
+        "meta": {
+          "imagePrompt": "colorful flowers in a garden, close-up shot"
+        }
+      },
+      {
+        "imageId": "img_phone",
+        "imageUrl": "",
+        "correctText": "手機",
+        "options": [
+          "手機",
+          "電腦",
+          "平板",
+          "相機"
+        ],
+        "meta": {
+          "imagePrompt": "a modern smartphone with blank screen, on a wooden table"
+        }
+      },
+      {
+        "imageId": "img_hamburger",
+        "imageUrl": "",
+        "correctText": "漢堡",
+        "options": [
+          "漢堡",
+          "披薩",
+          "熱狗",
+          "三明治"
+        ],
+        "meta": {
+          "imagePrompt": "a delicious hamburger with lettuce, tomato, and beef patty"
+        }
+      },
+      {
+        "imageId": "img_book",
+        "imageUrl": "",
+        "correctText": "書",
+        "options": [
+          "書",
+          "筆",
+          "橡皮擦",
+          "尺"
+        ],
+        "meta": {
+          "imagePrompt": "a stack of books on a shelf, with one open book"
+        }
+      },
+      {
+        "imageId": "img_sun",
+        "imageUrl": "",
+        "correctText": "太陽",
+        "options": [
+          "太陽",
+          "月亮",
+          "星星",
+          "雲"
+        ],
+        "meta": {
+          "imagePrompt": "bright sun in the sky with few clouds"
+        }
+      },
+      {
+        "imageId": "img_shoes",
+        "imageUrl": "",
+        "correctText": "鞋子",
+        "options": [
+          "鞋子",
+          "襪子",
+          "帽子",
+          "衣服"
+        ],
+        "meta": {
+          "imagePrompt": "a pair of sneakers on a wooden floor"
+        }
+      },
+      {
+        "imageId": "img_cup",
+        "imageUrl": "",
+        "correctText": "杯子",
+        "options": [
+          "杯子",
+          "碗",
+          "湯匙",
+          "叉子"
+        ],
+        "meta": {
+          "imagePrompt": "a white ceramic cup filled with hot coffee"
+        }
+      },
+      {
+        "imageId": "img_bus",
+        "imageUrl": "",
+        "correctText": "公車",
+        "options": [
+          "公車",
+          "計程車",
+          "火車",
+          "飛機"
+        ],
+        "meta": {
+          "imagePrompt": "a city bus on the road, picking up passengers"
+        }
+      },
+      {
+        "imageId": "img_cake",
+        "imageUrl": "",
+        "correctText": "蛋糕",
+        "options": [
+          "蛋糕",
+          "餅乾",
+          "布丁",
+          "冰淇淋"
+        ],
+        "meta": {
+          "imagePrompt": "a delicious chocolate cake with cream topping and berries"
+        }
+      },
+      {
+        "imageId": "img_key",
+        "imageUrl": "",
+        "correctText": "鑰匙",
+        "options": [
+          "鑰匙",
+          "門",
+          "窗戶",
+          "門鈴"
+        ],
+        "meta": {
+          "imagePrompt": "a shiny silver key with a keychain"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "match_a0_001",
+    "level": "A0",
+    "type": "match-pic",
+    "prompt": "將圖片與正確的中文詞語配對",
+    "pairs": [
+      {
+        "imageId": "img_apple",
+        "imageUrl": "/images/a0/apple.jpg",
+        "correctText": "蘋果",
+        "options": ["蘋果", "香蕉", "橘子", "梨子"]
+      },
+      {
+        "imageId": "img_cat",
+        "imageUrl": "/images/a0/cat.jpg", 
+        "correctText": "貓",
+        "options": ["狗", "貓", "鳥", "魚"]
+      },
+      {
+        "imageId": "img_house",
+        "imageUrl": "/images/a0/house.jpg",
+        "correctText": "房子",
+        "options": ["車子", "房子", "樹木", "花朵"]
+      }
+    ]
+  },
+  {
+    "id": "match_a0_002", 
+    "level": "A0",
+    "type": "match-pic",
+    "prompt": "選擇與圖片相符的中文詞語",
+    "pairs": [
+      {
+        "imageId": "img_water",
+        "imageUrl": "/images/a0/water.jpg",
+        "correctText": "水",
+        "options": ["水", "茶", "咖啡", "果汁"]
+      },
+      {
+        "imageId": "img_book",
+        "imageUrl": "/images/a0/book.jpg",
+        "correctText": "書",
+        "options": ["筆", "書", "紙", "桌子"]
+      },
+      {
+        "imageId": "img_sun",
+        "imageUrl": "/images/a0/sun.jpg", 
+        "correctText": "太陽",
+        "options": ["月亮", "星星", "太陽", "雲朵"]
+      }
+    ]
+  },
+  {
+    "id": "match_a0_003",
+    "level": "A0", 
+    "type": "match-pic",
+    "prompt": "看圖選詞",
+    "pairs": [
+      {
+        "imageId": "img_car",
+        "imageUrl": "/images/a0/car.jpg",
+        "correctText": "汽車", 
+        "options": ["腳踏車", "汽車", "公車", "火車"]
+      },
+      {
+        "imageId": "img_rice",
+        "imageUrl": "/images/a0/rice.jpg",
+        "correctText": "米飯",
+        "options": ["麵條", "米飯", "餃子", "包子"]
+      }
+    ]
+  },
+  {
+    "id": "match_a0_004",
+    "level": "A0",
+    "type": "match-pic", 
+    "prompt": "將圖片與詞語正確配對",
+    "pairs": [
+      {
+        "imageId": "img_phone",
+        "imageUrl": "/images/a0/phone.jpg",
+        "correctText": "手機",
+        "options": ["電腦", "手機", "電視", "相機"]
+      },
+      {
+        "imageId": "img_red",
+        "imageUrl": "/images/a0/red.jpg",
+        "correctText": "紅色",
+        "options": ["藍色", "綠色", "紅色", "黃色"]
+      },
+      {
+        "imageId": "img_big",
+        "imageUrl": "/images/a0/big.jpg", 
+        "correctText": "大",
+        "options": ["小", "大", "高", "矮"]
+      }
+    ]
+  },
+  {
+    "id": "match_a0_005",
+    "level": "A0",
+    "type": "match-pic",
+    "prompt": "選擇正確的中文詞語",
+    "pairs": [
+      {
+        "imageId": "img_family",
+        "imageUrl": "/images/a0/family.jpg",
+        "correctText": "家人",
+        "options": ["朋友", "家人", "老師", "學生"]
+      },
+      {
+        "imageId": "img_eat",
+        "imageUrl": "/images/a0/eating.jpg",
+        "correctText": "吃飯", 
+        "options": ["喝水", "睡覺", "吃飯", "走路"]
+      }
+    ]
+  },
+  {
+    "id": "match_a0_006",
+    "level": "A0",
+    "type": "match-pic",
+    "prompt": "圖文配對練習",
+    "pairs": [
+      {
+        "imageId": "img_happy",
+        "imageUrl": "/images/a0/happy.jpg",
+        "correctText": "高興",
+        "options": ["傷心", "生氣", "高興", "累"]
+      },
+      {
+        "imageId": "img_school",
+        "imageUrl": "/images/a0/school.jpg",
+        "correctText": "學校",
+        "options": ["醫院", "學校", "銀行", "郵局"]
+      },
+      {
+        "imageId": "img_cold",
+        "imageUrl": "/images/a0/cold.jpg",
+        "correctText": "冷",
+        "options": ["熱", "冷", "暖", "涼"]
+      }
+    ]
+  }
+]

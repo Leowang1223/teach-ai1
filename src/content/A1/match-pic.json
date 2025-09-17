@@ -1,0 +1,48 @@
+[
+  {
+    "id": "match_a1_001",
+    "level": "A1", 
+    "type": "match-pic",
+    "prompt": "將圖片與正確的詞語配對",
+    "pairs": [
+      {
+        "imageId": "img_shopping",
+        "imageUrl": "/images/a1/shopping.jpg",
+        "correctText": "購物",
+        "options": ["購物", "工作", "休息", "運動"]
+      },
+      {
+        "imageId": "img_weather",
+        "imageUrl": "/images/a1/rainy.jpg",
+        "correctText": "下雨",
+        "options": ["晴天", "下雨", "下雪", "颳風"]
+      },
+      {
+        "imageId": "img_cooking",
+        "imageUrl": "/images/a1/cooking.jpg",
+        "correctText": "做菜",
+        "options": ["洗衣", "做菜", "打掃", "看書"]
+      }
+    ]
+  },
+  {
+    "id": "match_a1_002",
+    "level": "A1",
+    "type": "match-pic", 
+    "prompt": "選擇與圖片相符的描述",
+    "pairs": [
+      {
+        "imageId": "img_hospital",
+        "imageUrl": "/images/a1/hospital.jpg",
+        "correctText": "看醫生",
+        "options": ["看醫生", "上學", "上班", "回家"]
+      },
+      {
+        "imageId": "img_birthday",
+        "imageUrl": "/images/a1/birthday.jpg",
+        "correctText": "生日派對",
+        "options": ["結婚", "生日派對", "畢業", "搬家"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "首頁",
+    "practice": "練習",
+    "progress": "進度",
+    "wrong": "錯題",
+    "settings": "設定"
+  },
+  "practice": {
+    "title": "練習題庫",
+    "description": "選擇你的練習類型",
+    "matchPic": "圖配詞",
+    "matchPicDesc": "將中文詞彙與圖片配對",
+    "listenChoice": "聽力選擇",
+    "listenChoiceDesc": "聽音選擇正確答案",
+    "wordOrder": "詞語排序",
+    "wordOrderDesc": "將詞語排列成正確順序",
+    "shadowReading": "跟讀練習",
+    "shadowReadingDesc": "跟隨母語發音練習",
+    "newsSmallTalk": "日常對話",
+    "newsSmallTalkDesc": "練習日常對話技巧",
+    "guided": "引導練習",
+    "guidedDesc": "跟隨結構化學習課程"
+  },
+  "session": {
+    "sessionConductor": "課程指揮官",
+    "practiceSession": "練習課程",
+    "timeRemaining": "剩餘時間",
+    "currentActivity": "當前活動",
+    "progress": "進度",
+    "completed": "已完成",
+    "sessionComplete": "課程完成！",
+    "goodJob": "做得好！",
+    "backToHome": "返回首頁",
+    "nextActivity": "下一個活動",
+    "skipActivity": "跳過活動"
+  },
+  "question": {
+    "loading": "載入中...",
+    "question": "第",
+    "of": "題，共",
+    "submit": "提交",
+    "next": "下一題",
+    "finish": "完成",
+    "correct": "正確！",
+    "incorrect": "錯誤",
+    "tryAgain": "再試一次",
+    "showAnswer": "顯示答案",
+    "playAudio": "播放音頻",
+    "hint": "提示",
+    "getHint": "獲取提示"
+  },
+  "result": {
+    "practiceComplete": "練習完成！",
+    "yourScore": "你的分數",
+    "correctAnswers": "答對",
+    "outOf": "題，共",
+    "excellent": "很棒！",
+    "good": "做得不錯！",
+    "needsPractice": "繼續練習！",
+    "reviewWrong": "複習錯題",
+    "practiceAgain": "再次練習",
+    "backToMenu": "返回選單"
+  },
+  "audio": {
+    "audioNotWorking": "音頻無法播放？",
+    "tryUnlocking": "嘗試解鎖音頻",
+    "unlock": "解鎖音頻",
+    "audioUnlocked": "音頻已解鎖！現在可以聽到聲音了。",
+    "audioFailed": "解鎖音頻失敗。請嘗試點擊播放按鈕。",
+    "noAudio": "無音頻檔案"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "界面語言",
+    "chineseUI": "中文界面",
+    "englishUI": "English Interface",
+    "audio": "音頻設定",
+    "ttsEngine": "語音合成引擎",
+    "webSpeech": "Web Speech API",
+    "piperTTS": "Piper TTS",
+    "auto": "自動選擇",
+    "volume": "音量",
+    "speed": "語音速度",
+    "practice": "練習設定",
+    "showPinyin": "顯示拼音",
+    "showHints": "啟用提示",
+    "difficulty": "難度等級"
+  },
+  "common": {
+    "cancel": "取消",
+    "confirm": "確認",
+    "save": "保存",
+    "close": "關閉",
+    "back": "返回",
+    "retry": "重試",
+    "skip": "跳過",
+    "continue": "繼續",
+    "start": "開始",
+    "stop": "停止",
+    "pause": "暫停",
+    "play": "播放",
+    "yes": "是",
+    "no": "否",
+    "minutes": "分鐘"
+  },
+  "level": {
+    "A0": "初學者 A0",
+    "A1": "基礎 A1",
+    "A2": "進階基礎 A2",
+    "selectLevel": "選擇你的等級",
+    "levelDescription": {
+      "A0": "完全初學者 - 學習基本詞彙和短語",
+      "A1": "基礎等級 - 基本對話和語法",
+      "A2": "進階基礎 - 更複雜的句子和主題"
+    }
+  },
+  "error": {
+    "loadingFailed": "載入失敗",
+    "networkError": "網路錯誤。請檢查你的連線。",
+    "audioError": "音頻播放錯誤",
+    "tryAgain": "請再試一次",
+    "somethingWrong": "出了點問題"
+  }
+}

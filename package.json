@@ -1,0 +1,32 @@
+{
+  "name": "ai-chinese-teach",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "check:piper": "node -e \"require('child_process').execSync(process.env.PIPER_BIN||'piper',{stdio:'inherit'})\" || echo 'Install piper first'"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "next-intl": "^4.3.9",
+    "openai": "^5.20.3",
+    "pinyin-pro": "^3.27.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.7",
+    "typescript": "^5"
+  }
+}

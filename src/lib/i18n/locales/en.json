@@ -1,0 +1,139 @@
+{
+  "nav": {
+    "home": "Home",
+    "practice": "Practice",
+    "progress": "Progress",
+    "wrong": "Review",
+    "settings": "Settings"
+  },
+  "pipeline": {
+    "title": "Guided practice",
+    "subtitle": "Easy → hard. Time decides how many items you'll get.",
+    "choose.time": "Choose your practice time",
+    "minutes.5": "5 min",
+    "minutes.10": "10 min", 
+    "minutes.15": "15 min",
+    "start": "Start",
+    "step": "Step",
+    "of": "of",
+    "end.title": "Great job!",
+    "end.localnews": "Local news small talk",
+    "end.exit": "Exit"
+  },
+  "practice": {
+    "title": "Practice Exercises",
+    "description": "Choose your exercise type",
+    "matchPic": "Image Matching",
+    "matchPicDesc": "Match Chinese words with images",
+    "listenChoice": "Listening Comprehension",
+    "listenChoiceDesc": "Listen and choose the correct answer",
+    "wordOrder": "Word Order",
+    "wordOrderDesc": "Arrange words in correct order",
+    "shadowReading": "Shadow Reading",
+    "shadowReadingDesc": "Read along with native pronunciation",
+    "newsSmallTalk": "Daily Conversations",
+    "newsSmallTalkDesc": "Practice everyday conversation skills",
+    "guided": "Guided Practice",
+    "guidedDesc": "Follow structured learning sessions"
+  },
+  "session": {
+    "sessionConductor": "Session Manager",
+    "practiceSession": "Practice Session",
+    "timeRemaining": "Time Remaining",
+    "currentActivity": "Current Activity",
+    "progress": "Progress",
+    "completed": "Completed",
+    "sessionComplete": "Session Complete!",
+    "goodJob": "Good job!",
+    "backToHome": "Back to Home",
+    "nextActivity": "Next Activity",
+    "skipActivity": "Skip Activity"
+  },
+  "question": {
+    "loading": "Loading...",
+    "question": "Question",
+    "of": "of",
+    "submit": "Submit",
+    "next": "Next",
+    "finish": "Finish",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "tryAgain": "Try Again",
+    "showAnswer": "Show Answer",
+    "playAudio": "Play Audio",
+    "hint": "Hint",
+    "getHint": "Get Hint"
+  },
+  "result": {
+    "practiceComplete": "Practice Complete!",
+    "yourScore": "Your Score",
+    "correctAnswers": "correct answers",
+    "outOf": "out of",
+    "excellent": "Excellent!",
+    "good": "Good work!",
+    "needsPractice": "Keep practicing!",
+    "reviewWrong": "Review Mistakes",
+    "practiceAgain": "Practice Again",
+    "backToMenu": "Back to Menu"
+  },
+  "audio": {
+    "audioNotWorking": "Audio not working?",
+    "tryUnlocking": "Try unlocking audio",
+    "unlock": "Unlock Audio",
+    "audioUnlocked": "Audio unlocked! You can now hear sounds.",
+    "audioFailed": "Failed to unlock audio. Please try tapping the play button.",
+    "noAudio": "No audio available"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Interface Language",
+    "chineseUI": "中文界面",
+    "englishUI": "English Interface",
+    "audio": "Audio Settings",
+    "ttsEngine": "Text-to-Speech Engine",
+    "webSpeech": "Web Speech API",
+    "piperTTS": "Piper TTS",
+    "auto": "Auto Select",
+    "volume": "Volume",
+    "speed": "Speech Speed",
+    "practice": "Practice Settings",
+    "showPinyin": "Show Pinyin",
+    "showHints": "Enable Hints",
+    "difficulty": "Difficulty Level"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "close": "Close",
+    "back": "Back",
+    "retry": "Retry",
+    "skip": "Skip",
+    "continue": "Continue",
+    "start": "Start",
+    "stop": "Stop",
+    "pause": "Pause",
+    "play": "Play",
+    "yes": "Yes",
+    "no": "No",
+    "minutes": "minutes"
+  },
+  "level": {
+    "A0": "Beginner A0",
+    "A1": "Elementary A1", 
+    "A2": "Pre-Intermediate A2",
+    "selectLevel": "Select Your Level",
+    "levelDescription": {
+      "A0": "Complete beginner - Learn basic vocabulary and phrases",
+      "A1": "Elementary level - Basic conversation and grammar",
+      "A2": "Pre-intermediate - More complex sentences and topics"
+    }
+  },
+  "error": {
+    "loadingFailed": "Loading failed",
+    "networkError": "Network error. Please check your connection.",
+    "audioError": "Audio playback error",
+    "tryAgain": "Please try again",
+    "somethingWrong": "Something went wrong"
+  }
+}
